@@ -1,0 +1,6 @@
+✅ Create items
+✅ View items
+✅ Update items
+✅ Delete items
+✅ Mark complete (extra feature)
+✅ Exit app
